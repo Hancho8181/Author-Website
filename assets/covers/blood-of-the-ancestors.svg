@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200">
+  <defs><radialGradient id="g" cx="50%" cy="62%" r="58%"><stop offset="0" stop-color="#f2a24f"/><stop offset=".28" stop-color="#731f18"/><stop offset="1" stop-color="#07080d"/></radialGradient></defs>
+  <rect width="800" height="1200" fill="#07080d"/><rect x="42" y="42" width="716" height="1116" fill="url(#g)" stroke="#c99a45" stroke-width="5"/>
+  <path d="M400 332 C494 450 544 565 496 698 C460 800 340 800 304 698 C256 565 306 450 400 332Z" fill="none" stroke="#d7aa58" stroke-width="6" opacity=".62"/>
+  <path d="M182 884 C284 748 492 754 616 884 L680 1200 H120Z" fill="#07080d" opacity=".82"/><path d="M400 480 V826 M312 616 H488 M344 724 H456" stroke="#f4e7c8" stroke-width="5" opacity=".45"/>
+  <text x="400" y="176" fill="#f4e7c8" font-family="Georgia,serif" font-size="78" text-anchor="middle">Blood</text><text x="400" y="254" fill="#f4e7c8" font-family="Georgia,serif" font-size="52" text-anchor="middle">of the Ancestors</text>
+  <text x="400" y="1084" fill="#c99a45" font-family="Arial,sans-serif" font-size="24" letter-spacing="5" text-anchor="middle">THE VEIL CHRONICLES · BOOK II</text>
+</svg>

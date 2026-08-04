@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" role="img" aria-labelledby="title desc">
+  <title id="title">The Last Lantern legacy cover placeholder</title>
+  <desc id="desc">A dark fantasy-style legacy placeholder cover with a lighthouse beam.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1a2d2f"/>
+      <stop offset="0.58" stop-color="#253f39"/>
+      <stop offset="1" stop-color="#8c4d3f"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" x2="1">
+      <stop offset="0" stop-color="#f7f3d2" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#f7f3d2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#sky)"/>
+  <path d="M0 640 C140 600 240 700 390 650 C520 605 640 625 800 570 L800 1200 L0 1200 Z" fill="#121819" opacity="0.68"/>
+  <path d="M342 412 L438 412 L472 1030 L308 1030 Z" fill="#f3eadc"/>
+  <path d="M326 412 L454 412 L420 330 L360 330 Z" fill="#1b2525"/>
+  <rect x="360" y="456" width="80" height="48" fill="#243c35"/>
+  <path d="M438 430 L800 330 L800 505 L438 482 Z" fill="url(#beam)" opacity="0.72"/>
+  <text x="72" y="120" fill="#fffdf8" font-family="Georgia, serif" font-size="44">Author Name</text>
+  <text x="72" y="930" fill="#fffdf8" font-family="Georgia, serif" font-size="76" font-weight="700">The Last</text>
+  <text x="72" y="1018" fill="#fffdf8" font-family="Georgia, serif" font-size="76" font-weight="700">Lantern</text>
+</svg>

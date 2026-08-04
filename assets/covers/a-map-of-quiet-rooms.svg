@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" role="img" aria-labelledby="title desc">
+  <title id="title">A Map of Quiet Rooms legacy cover placeholder</title>
+  <desc id="desc">A warm architectural legacy placeholder cover with a floor plan.</desc>
+  <defs>
+    <linearGradient id="rooms" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#efe2c9"/>
+      <stop offset="0.56" stop-color="#9f6f45"/>
+      <stop offset="1" stop-color="#243c35"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#rooms)"/>
+  <rect x="110" y="260" width="580" height="610" fill="none" stroke="#fffdf8" stroke-width="14" opacity="0.76"/>
+  <path d="M110 520 H690 M332 260 V870 M508 520 V870 M332 610 H508 M332 730 H690" stroke="#fffdf8" stroke-width="10" opacity="0.76"/>
+  <rect x="386" y="610" width="74" height="120" fill="#243c35" opacity="0.86"/>
+  <circle cx="423" cy="670" r="18" fill="#c99a45"/>
+  <text x="72" y="120" fill="#161616" font-family="Georgia, serif" font-size="44">Author Name</text>
+  <text x="72" y="928" fill="#fffdf8" font-family="Georgia, serif" font-size="60" font-weight="700">A Map of</text>
+  <text x="72" y="1004" fill="#fffdf8" font-family="Georgia, serif" font-size="60" font-weight="700">Quiet Rooms</text>
+</svg>

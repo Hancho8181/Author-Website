@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Winter Radio legacy cover placeholder</title>
+  <desc id="desc">A dark fantasy-style legacy placeholder cover with radio towers and snowfall.</desc>
+  <defs>
+    <linearGradient id="winter" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#222737"/>
+      <stop offset="0.58" stop-color="#5a3340"/>
+      <stop offset="1" stop-color="#b85f4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#winter)"/>
+  <path d="M0 820 C170 760 300 840 475 790 C610 752 702 774 800 730 L800 1200 L0 1200 Z" fill="#151820" opacity="0.65"/>
+  <path d="M250 880 L360 370 L470 880" fill="none" stroke="#fffdf8" stroke-width="14" opacity="0.82"/>
+  <path d="M300 650 H420 M280 760 H440 M326 526 H394" stroke="#fffdf8" stroke-width="12" opacity="0.75"/>
+  <text x="72" y="120" fill="#fffdf8" font-family="Georgia, serif" font-size="44">Author Name</text>
+  <text x="72" y="930" fill="#fffdf8" font-family="Georgia, serif" font-size="78" font-weight="700">Winter</text>
+  <text x="72" y="1018" fill="#fffdf8" font-family="Georgia, serif" font-size="78" font-weight="700">Radio</text>
+</svg>

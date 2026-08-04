@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1000" role="img" aria-labelledby="title desc">
+  <title id="title">J. A. Drew author portrait placeholder</title>
+  <desc id="desc">A polished cinematic fantasy-style author portrait placeholder with warm candlelight and a dark magical background.</desc>
+  <defs>
+    <radialGradient id="glow" cx="52%" cy="34%" r="58%">
+      <stop offset="0" stop-color="#d8a061"/>
+      <stop offset="0.35" stop-color="#7a4b32"/>
+      <stop offset="1" stop-color="#07111d"/>
+    </radialGradient>
+    <linearGradient id="robe" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#141923"/>
+      <stop offset="1" stop-color="#02070d"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="1000" fill="#030912"/>
+  <rect width="760" height="1000" fill="url(#glow)" opacity="0.58"/>
+  <circle cx="380" cy="352" r="154" fill="#7b4a33"/>
+  <path d="M240 322 C246 160 514 160 520 324 C500 244 462 206 380 204 C300 207 260 246 240 322Z" fill="#18120f"/>
+  <path d="M238 294 C192 370 194 520 254 622 C204 612 156 548 144 466 C130 364 166 302 238 294Z" fill="#18120f"/>
+  <path d="M522 294 C568 370 566 520 506 622 C556 612 604 548 616 466 C630 364 594 302 522 294Z" fill="#18120f"/>
+  <path d="M220 780 C252 624 506 624 540 780 L620 1000 H140Z" fill="url(#robe)"/>
+  <path d="M306 360 C330 382 352 382 374 360" fill="none" stroke="#160b07" stroke-width="9" stroke-linecap="round"/>
+  <path d="M412 360 C436 382 458 382 480 360" fill="none" stroke="#160b07" stroke-width="9" stroke-linecap="round"/>
+  <path d="M382 386 C370 432 368 462 392 470" fill="none" stroke="#4f2b20" stroke-width="10" stroke-linecap="round"/>
+  <path d="M316 540 C352 574 416 574 452 540" fill="none" stroke="#24110c" stroke-width="17" stroke-linecap="round"/>
+  <path d="M300 516 C350 548 412 548 464 516" fill="none" stroke="#21100c" stroke-width="34" stroke-linecap="round"/>
+  <g fill="none" stroke="#21100c" stroke-width="18" stroke-linecap="round" opacity="0.95">
+    <path d="M240 228 C196 300 204 440 246 594"/>
+    <path d="M286 204 C250 312 248 488 286 672"/>
+    <path d="M332 194 C310 330 312 492 330 710"/>
+    <path d="M430 194 C452 330 450 492 432 710"/>
+    <path d="M474 204 C510 312 512 488 474 672"/>
+    <path d="M520 228 C564 300 556 440 514 594"/>
+  </g>
+  <circle cx="380" cy="752" r="28" fill="none" stroke="#d7aa58" stroke-width="5"/>
+  <path d="M380 708 V796 M336 752 H424 M350 722 L410 782 M410 722 L350 782" stroke="#d7aa58" stroke-width="3"/>
+  <rect x="64" y="74" width="632" height="852" fill="none" stroke="#d7aa58" stroke-opacity="0.28" stroke-width="2"/>
+  <path d="M124 854 C220 908 528 908 636 854" fill="none" stroke="#d7aa58" stroke-opacity="0.22" stroke-width="2"/>
+</svg>
